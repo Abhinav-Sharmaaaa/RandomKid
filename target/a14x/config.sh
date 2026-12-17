@@ -4,7 +4,7 @@
 TARGET_NAME="Galaxy A14 5G"
 TARGET_CODENAME="a14x"
 # Stock bootloader/AP on the phone: A146BXXSFDZI2 (SM-A146B, CSC INS); non-A/B, dynamic partitions
-TARGET_FIRMWARE="SM-A146B/INS/350498051234567"
+TARGET_FIRMWARE="SM-A146B/INS/356163211234568"
 TARGET_EXTRA_FIRMWARES=()
 # Vendor is API 33 (Android 13 vendor, like a53x with Android 12 vendor): needs vendor compat patches
 TARGET_PLATFORM_SDK_VERSION=36
