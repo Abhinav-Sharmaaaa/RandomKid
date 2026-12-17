@@ -16,6 +16,11 @@ jobs:
         with:
           submodules: 'recursive'
 
+      - name: Restore prebuilt blobs from upstream UN1CA
+        run: |
+          git fetch --depth 1 https://github.com/salvogiangri/UN1CA.git sixteen
+          git checkout FETCH_HEAD -- prebuilts
+          du -sh prebuilts
       - name: Free disk space
         run: |
           sudo rm -rf /usr/share/dotnet /usr/local/lib/android /opt/ghc /opt/hostedtoolcache/CodeQL
