@@ -12,6 +12,20 @@ TARGET_FIRMWARE_PATH="$(cut -d "/" -f 1 -s <<< "$TARGET_FIRMWARE")_$(cut -d "/" 
 TARGET_SDHMS_APK="$FW_DIR/$TARGET_FIRMWARE_PATH/system/system/priv-app/SamsungDeviceHealthManagerService/SamsungDeviceHealthManagerService.apk"
 SDHMS_APKTOOL_PATH="$APKTOOL_DIR/system/priv-app/SamsungDeviceHealthManagerService/SamsungDeviceHealthManagerService.apk"
 
+# Only swap the SIOP (thermal) policy if a real policy file is available, either as a
+# device override or inside the target stock SDHMS app. Otherwise keep the source policy
+# instead of aborting.
+_ORIG_SSRM_POLICY="$TARGET_DVFSAPP_CONFIG_SSRM_POLICY_FILENAME"
+if [[ "$SOURCE_DVFSAPP_CONFIG_SSRM_POLICY_FILENAME" != "$TARGET_DVFSAPP_CONFIG_SSRM_POLICY_FILENAME" ]] && \
+        [[ "$TARGET_DVFSAPP_CONFIG_SSRM_POLICY_FILENAME" != "ssrm_default" ]] && \
+        [ ! -f "$SRC_DIR/target/$TARGET_CODENAME/dvfs/siop_model.xml" ] && \
+        { [ ! -f "$TARGET_SDHMS_APK" ] || \
+            { ! unzip -l "$TARGET_SDHMS_APK" "assets/$TARGET_DVFSAPP_CONFIG_SSRM_POLICY_FILENAME.xml" &> /dev/null && \
+              ! unzip -l "$TARGET_SDHMS_APK" "assets/$TARGET_DVFSAPP_CONFIG_SSRM_POLICY_FILENAME" &> /dev/null; }; }; then
+    LOGW "No \"$TARGET_DVFSAPP_CONFIG_SSRM_POLICY_FILENAME\" policy file available. Keeping source SIOP policy"
+    TARGET_DVFSAPP_CONFIG_SSRM_POLICY_FILENAME="$SOURCE_DVFSAPP_CONFIG_SSRM_POLICY_FILENAME"
+fi
+
 # SEC_PRODUCT_FEATURE_DVFSAPP_CONFIG_DVFS_POLICY_FILENAME
 if [[ "$SOURCE_DVFSAPP_CONFIG_DVFS_POLICY_FILENAME" != "$TARGET_DVFSAPP_CONFIG_DVFS_POLICY_FILENAME" ]]; then
     SMALI_PATCH "system" "system/framework/ssrm.jar" \
@@ -128,5 +142,7 @@ else
     fi
 fi
 
+TARGET_DVFSAPP_CONFIG_SSRM_POLICY_FILENAME="$_ORIG_SSRM_POLICY"
+unset _ORIG_SSRM_POLICY
 unset TARGET_FIRMWARE_PATH TARGET_SDHMS_APK SDHMS_APKTOOL_PATH SIOP_MODEL_FILE
 unset -f _LOG
