@@ -1,0 +1,108 @@
+name: Build a14x (Galaxy A14 5G)
+
+on:
+  workflow_dispatch:
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-24.04
+    steps:
+      - name: Checkout repo
+        uses: actions/checkout@v4
+        with:
+          submodules: 'recursive'
+
+      - name: Free disk space
+        run: |
+          sudo rm -rf /usr/share/dotnet /usr/local/lib/android /opt/ghc /opt/hostedtoolcache/CodeQL
+          sudo docker image prune --all --force
+          df -h /
+
+      - name: Set up build environment
+        run: |
+          sudo apt update
+          DEBIAN_FRONTEND=noninteractive sudo apt install -yq \
+            attr ccache clang ffmpeg libbrotli-dev libbz2-dev \
+            libgtest-dev libprotobuf-dev libunwind-dev libpcre2-dev \
+            libzstd-dev linux-modules-extra-$(uname -r) lld protobuf-compiler webp
+          sudo modprobe erofs f2fs
+          git config --global user.name "github-actions[bot]"
+          git config --global user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+      - name: Platform signing keys
+        env:
+          PK8: ${{ secrets.PLATFORM_KEY_PK8 }}
+          PEM: ${{ secrets.PLATFORM_KEY_PEM }}
+        run: |
+          if [ -n "$PK8" ] && [ -n "$PEM" ]; then
+            echo -n "$PK8" | base64 --decode > security/unica_platform.pk8
+            echo -n "$PEM" | base64 --decode > security/unica_platform.x509.pem
+          else
+            openssl genrsa 2048 | openssl pkcs8 -topk8 -outform DER -nocrypt -out security/unica_platform.pk8
+            openssl req -new -x509 -key <(openssl pkcs8 -inform DER -nocrypt -in security/unica_platform.pk8) \
+              -out security/unica_platform.x509.pem -days 10000 -subj "/CN=a14x-test"
+          fi
+
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+          cache: gradle
+
+      - name: Generate build config
+        run: |
+          source ./buildenv.sh a14x
+          {
+            echo "DEBUG=$DEBUG"
+            echo "SRC_DIR=$SRC_DIR"
+            echo "OUT_DIR=$OUT_DIR"
+            echo "ODIN_DIR=$ODIN_DIR"
+            echo "FW_DIR=$FW_DIR"
+            echo "TOOLS_DIR=$TOOLS_DIR"
+            echo "APKTOOL_DIR=$APKTOOL_DIR"
+            echo "WORK_DIR=$WORK_DIR"
+            echo "TMP_DIR=$TMP_DIR"
+          } >> "$GITHUB_ENV"
+          sed -e "/Automatically/d" -e "s/\"//g" "$OUT_DIR/config.sh" >> "$GITHUB_ENV"
+          echo "$TOOLS_DIR/bin" >> "$GITHUB_PATH"
+
+      - name: Build dependencies
+        run: ./scripts/build_dependencies.sh
+
+      - name: Download stock firmwares
+        run: ./scripts/download_fw.sh
+
+      - name: Extract stock firmwares
+        run: ./scripts/extract_fw.sh
+
+      - name: Report stock A146B info
+        continue-on-error: true
+        run: |
+          mkdir -p report
+          {
+            echo "== firmware dirs =="; ls -R "$FW_DIR" | head -80
+            echo "== lpdump =="; for f in $(find "$FW_DIR" -name 'super*.img' | head -3); do "$TOOLS_DIR/bin/lpdump" "$f" 2>&1 | head -80; done
+            echo "== build.prop =="; find "$FW_DIR" -name build.prop -path '*system*' | head -3 | xargs -r grep -H -E 'ro.build.version.(release|sdk|incremental)|ro.product.(vendor|system).name'
+          } > report/a14x_report.txt 2>&1 || true
+
+      - name: Build ROM
+        id: rom
+        continue-on-error: true
+        run: |
+          mkdir -p report
+          ./scripts/make_rom.sh 2>&1 | tee report/make_rom.log
+
+      - name: Upload output
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: a14x-output
+          path: |
+            out/*.zip
+            out/*.tar
+            report/
+          if-no-files-found: warn
