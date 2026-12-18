@@ -7,4 +7,5 @@
     <dimen name="status_bar_camera_top_margin">8.0px</dimen>
     <dimen name="status_bar_height_portrait">4.069977mm</dimen>
     <dimen name="status_bar_indicator_corner_padding">64.0px</dimen>
+    <dimen name="physical_power_button_center_screen_location_y">1150.0px</dimen>
 </resources>
