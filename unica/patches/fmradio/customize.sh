@@ -5,7 +5,19 @@ fi
 
 if [ ! "$(GET_FLOATING_FEATURE_CONFIG "SEC_FLOATING_FEATURE_FMRADIO_SUPPORT_EXTERNAL_RADIO_CHIPSET")" ]; then
     if [ ! -f "$WORK_DIR/system/system/lib64/libfmradio_jni.so" ]; then
-        ABORT "SEC_FLOATING_FEATURE_FMRADIO_SUPPORT_EXTERNAL_RADIO_CHIPSET is not set but \"libfmradio_jni.so\" is missing in /system/system/lib64"
+        # The source firmware has no FM Radio, so try the target (stock) firmware
+        _FM_FW_PATH="$FW_DIR/$(cut -d "/" -f 1 -s <<< "$TARGET_FIRMWARE")_$(cut -d "/" -f 2 -s <<< "$TARGET_FIRMWARE")/system/system"
+        if [ -f "$_FM_FW_PATH/lib64/libfmradio_jni.so" ]; then
+            ADD_TO_WORK_DIR "$TARGET_FIRMWARE" "system" "system/lib64/libfmradio_jni.so" 0 0 644 "u:object_r:system_lib_file:s0"
+            if [ -f "$_FM_FW_PATH/lib/libfmradio_jni.so" ]; then
+                ADD_TO_WORK_DIR "$TARGET_FIRMWARE" "system" "system/lib/libfmradio_jni.so" 0 0 644 "u:object_r:system_lib_file:s0"
+            fi
+            unset _FM_FW_PATH
+        else
+            unset _FM_FW_PATH
+            LOGW "\"libfmradio_jni.so\" is missing in both source and target firmware. Skipping FM Radio"
+            return 0
+        fi
     fi
 fi
 
