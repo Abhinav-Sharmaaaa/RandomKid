@@ -151,11 +151,21 @@ for i in "${FIRMWARES[@]}"; do
     LOG "- Downloading firmware..."
     [ -f "$ODIN_DIR/${MODEL}_${CSC}/.downloaded" ] && rm -rf "$ODIN_DIR/${MODEL}_${CSC}"
     mkdir -p "$ODIN_DIR/${MODEL}_${CSC}"
-    # Anan's samloader stores its logs in the current working directory, let's move into OUT_DIR just for this time
-    (
-    cd "$OUT_DIR" || exit 1
-    samloader -m "$MODEL" -r "$CSC" -i "$IMEI" -s "$SERIAL_NO" download -O "$ODIN_DIR/${MODEL}_${CSC}" 1> /dev/null || exit 1
-    )
+    # Prefer the prebuilt multi-threaded (Rust) samloader, fall back to Anan's samloader
+    FAST_SAMLOADER="$SRC_DIR/prebuilts/samloader/samloader"
+    if [ -x "$FAST_SAMLOADER" ] && "$FAST_SAMLOADER" download -m "$MODEL" -r "$CSC" -j 8 \
+            -o "$ODIN_DIR/${MODEL}_${CSC}/firmware.zip" 1> /dev/null; then
+        :
+    else
+        [ -x "$FAST_SAMLOADER" ] && LOG "\033[0;33m! Fast downloader failed, falling back to samloader\033[0m"
+        rm -rf "$ODIN_DIR/${MODEL}_${CSC}"
+        mkdir -p "$ODIN_DIR/${MODEL}_${CSC}"
+        # Anan's samloader stores its logs in the current working directory, let's move into OUT_DIR just for this time
+        (
+        cd "$OUT_DIR" || exit 1
+        samloader -m "$MODEL" -r "$CSC" -i "$IMEI" -s "$SERIAL_NO" download -O "$ODIN_DIR/${MODEL}_${CSC}" 1> /dev/null || exit 1
+        )
+    fi
 
     ZIP_FILE="$(find "$ODIN_DIR/${MODEL}_${CSC}" -name "*.zip" | sort -r | head -n 1)"
     if [ ! "$ZIP_FILE" ] || [ ! -f "$ZIP_FILE" ]; then
