@@ -78,8 +78,12 @@ jobs:
       - name: Build dependencies
         run: ./scripts/build_dependencies.sh
 
-      - name: Download stock firmwares
-        run: ./scripts/download_fw.sh
+      - name: Download stock firmwares (parallel)
+        run: |
+          ./scripts/download_fw.sh --ignore-target & p1=$!
+          ./scripts/download_fw.sh --ignore-source & p2=$!
+          wait $p1 || exit 1
+          wait $p2 || exit 1
 
       - name: Extract stock firmwares
         run: ./scripts/extract_fw.sh
