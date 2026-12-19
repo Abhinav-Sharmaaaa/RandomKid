@@ -1,0 +1,1487 @@
+Starting TWRP 3.7.1_12-AshutoshCodeSpace-b25dd5d4 on Fri Dec 18 05:06:08 2026
+ (pid 316)
+I:=> product model: 'SM-A146B'
+I:=> using device id: 'SM-A146B'
+TW_NO_REBOOT_BOOTLOADER := true
+RECOVERY_SDCARD_ON_DATA := true
+I:Lun file '/config/usb_gadget/g1/functions/mass_storage.0/lun.0/file' does not exist, USB storage mode disabled
+TW_HAS_DOWNLOAD_MODE := true
+TW_INCLUDE_FASTBOOTD := true
+PRODUCT_USE_DYNAMIC_PARTITIONS := true
+I:TW_BRIGHTNESS_PATH := /sys/class/backlight/panel/brightness
+I:Found brightness file at '/sys/class/backlight/panel/brightness'
+I:TWFunc::Set_Brightness: Setting brightness control to 255
+I:TW_EXCLUDE_ENCRYPTED_BACKUPS := true
+I:LANG: en
+I:TW_NO_LEGACY_PROPS := true
+boot command: boot-recovery
+I:Startup Commands: 
+=> Linking mtab
+=> Processing /etc/recovery.fstab
+I:Reading /etc/twrp.flags
+I:Reading /etc/recovery.fstab
+I:Processing '/system'
+I:Created '/system_root' folder.
+I:Unhandled flag: 'avb=vbmeta'
+I:Unhandled flag: 'first_stage_mount'
+I:Trying to prepare system from super partition
+I:Symlinking /dev/block/dm-0 => /dev/block/bootdevice/by-name/system 
+I:Found an additional entry for '/system'
+I:Processing '/system'
+I:Found an additional entry for '/system'
+I:Processing '/system'
+I:Processing '/vendor'
+I:Unhandled flag: 'avb'
+I:Unhandled flag: 'first_stage_mount'
+I:Trying to prepare vendor from super partition
+I:Symlinking /dev/block/dm-4 => /dev/block/bootdevice/by-name/vendor 
+I:Processing '/product'
+I:Created '/product' folder.
+I:Unhandled flag: 'avb'
+I:Unhandled flag: 'first_stage_mount'
+I:Trying to prepare product from super partition
+I:Symlinking /dev/block/dm-2 => /dev/block/bootdevice/by-name/product 
+I:Processing '/odm'
+I:Unhandled flag: 'avb'
+I:Unhandled flag: 'first_stage_mount'
+I:Trying to prepare odm from super partition
+I:Symlinking /dev/block/dm-1 => /dev/block/bootdevice/by-name/odm 
+I:Processing '/boot'
+I:Unhandled flag: 'recoveryonly'
+I:Processing '/recovery'
+I:Unhandled flag: 'recoveryonly'
+I:Processing '/metadata'
+I:Unhandled flag: 'first_stage_mount'
+I:Processing '/data'
+I:Unhandled flag: 'recoveryonly'
+I:Ignoring the 'fscompress' fstab flag
+I:Processing '/cache'
+I:Created '/cache' folder.
+I:Unhandled flag: 'recoveryonly'
+I:Processing '/sdcard'
+I:Unhandled flag: 'recoveryonly'
+I:Processing '/efs'
+I:Unhandled flag: 'recoveryonly'
+I:Processing '/sec_efs'
+I:Unhandled flag: 'recoveryonly'
+I:Processing '/modem'
+I:Unhandled flag: 'recoveryonly'
+I:Processing '/misc'
+I:Unhandled flag: 'recoveryonly'
+I:Processing '/dtbo'
+I:Unhandled flag: 'recoveryonly'
+I:Processing '/prism'
+I:Unhandled flag: 'recoveryonly'
+I:Processing '/optics'
+I:Unhandled flag: 'recoveryonly'
+I:Processing '/vbmeta_system'
+I:Unhandled flag: 'recoveryonly'
+I:Processing '/vendor_boot'
+I:Unhandled flag: 'recoveryonly'
+I:Processing '/vbmeta_samsung'
+I:Unhandled flag: 'recoveryonly'
+I:Processing '/vendor_dlkm'
+I:Unhandled flag: 'avb=vbmeta'
+I:Unhandled flag: 'first_stage_mount'
+I:Trying to prepare vendor_dlkm from super partition
+I:Symlinking /dev/block/dm-5 => /dev/block/bootdevice/by-name/vendor_dlkm 
+I:Processing '/system_dlkm'
+I:Unhandled flag: 'avb'
+I:Unhandled flag: 'first_stage_mount'
+I:Trying to prepare system_dlkm from super partition
+I:Symlinking /dev/block/dm-3 => /dev/block/bootdevice/by-name/system_dlkm 
+I:Found an additional entry for '/system_dlkm'
+I:Processing '/system_dlkm'
+I:Found an additional entry for '/system_dlkm'
+I:Processing '/system_dlkm'
+I:Processing '/init_boot'
+I:Unhandled flag: 'recoveryonly'
+I:Processing remaining twrp.flags
+I:Processing '/cp_debug'
+I:Processing '/external_sd'
+I:Created '/external_sd' folder.
+I:Processing '/odm_image'
+I:Processing '/optics_image'
+I:Processing '/prism_image'
+I:Processing '/product_image'
+I:Processing '/system_dlkm_image'
+I:Processing '/system_image'
+I:Processing '/up_param'
+I:Processing '/usb-otg'
+I:Created '/usb-otg' folder.
+I:Processing '/vbmeta'
+I:Processing '/vendor_dlkm_image'
+I:Processing '/vendor_image'
+I:Found an additional entry for '/vendor_dlkm'
+I:Processing '/vendor_dlkm'
+I:Setting 'external_storage.projid.enabled' to '1' from /vendor/build.prop
+I:Setting 'external_storage.casefold.enabled' to '1' from /vendor/build.prop
+I:Setting 'external_storage.sdcardfs.enabled' to '0' from /vendor/build.prop
+I:GetFstabPath: /odm/etc/fstab.s5e8535
+I:GetFstabPath: /vendor/etc/fstab.s5e8535
+I:Fstab: /vendor/etc/fstab.s5e8535
+I:Reading /etc/additional.fstab
+I:Processing '/metadata'
+I:Unhandled flag: 'first_stage_mount'
+I:Processing '/data'
+I:Unhandled flag: 'latemount'
+I:Unhandled flag: 'reservedsize=128M'
+I:Unhandled flag: 'checkpoint=fs'
+I:Ignoring the 'fscompress' fstab flag
+I:FBE contents 'aes-256-xts', filenames 'aes-256-cts:v2+inlinecrypt_optimized+wrappedkey_v0'
+I:Metadata contents 'aes-256-xts', filenames 'wrappedkey_v0'
+I:setting Key_Directory to: /metadata/vold/metadata_encryption
+I:Done processing fstab files
+I:Property ro.boot.product.vendor.sku not found, trying to get vintf manifest file name from ro.board.platform
+I:Separate manifest doesn't exist for 'android.hardware.keymaster'
+I:/vendor/etc/vintf/manifest_universal8535.xml not found. Using default path for manifest.xml
+I:PageManager::LoadFileToBuffer loading filename: '/vendor/etc/vintf/manifest.xml' directly
+I:Looking for 'android.hardware.keymaster' service in manifest
+I:Keymaster_Ver::Unable to find vendor manifest on the device, and no default value set. Checking the ramdisk manifest
+I:Property ro.boot.product.vendor.sku not found, trying to get vintf manifest file name from ro.board.platform
+I:Separate manifest doesn't exist for 'android.hardware.keymaster'
+I:/vendor/etc/vintf/manifest_universal8535.xml not found. Using default path for manifest.xml
+I:Keymaster_Ver::Using keymaster version '' for decryption
+Starting the UI...
+Skipping adf graphics -- not present in build tree
+width: 1080, height: 2408
+setting DRM_FORMAT_XBGR8888 and GGL_PIXEL_FORMAT_RGBA_8888
+setting DRM_FORMAT_XBGR8888 and GGL_PIXEL_FORMAT_RGBA_8888
+Atomic Commit succeedUsing drm graphics.
+I:TWFunc::Set_Brightness: Setting brightness control to 255
+I:Loading package: splash (/twres/splash.xml)
+I:Load XML directly
+I:PageManager::LoadFileToBuffer loading filename: '/twres/splash.xml' directly
+I:Checking resolution...
+I:Scaling theme width 1.000000x and height 1.212500x, offsets x: 0 y: 80 w: 0 h: -80
+I:Loading resources...
+I:Loading variables...
+I:Loading mouse cursor...
+I:Loading pages...
+I:Loading page splash
+I:Switching packages (splash)
+I:Setting up '/data' as data/media emulated storage.
+I:Unable to mount '/sdcard'
+I:Actual block device: '/dev/block/mmcblk0p1', current file system: 'vfat'
+I:Recreating /data/media folder.
+I:Unable to mount '/sdcard'
+I:Actual block device: '/dev/block/mmcblk0p1', current file system: 'vfat'
+I:Apex is disabled in this build
+I:No recovery folder found. Using default folder.
+I:Backup folder set to '/data/media/TWRP/BACKUPS/SM-A146B'
+Updating partition details...
+I:checking for twrp app
+I:Data backup size is 0MB, free: 110635MB.
+...done
+/super | /dev/block/by-name/super | Size: 0MB
+   Flags: Can_Be_Backed_Up IsPresent Can_Flash_Img 
+   Alternate_Block_Device: /dev/block/by-name/super
+   Display_Name: super
+   Backup_Path: /super
+   Backup_Name: super
+   Backup_Display_Name: Super (system vendor product odm)
+   Current_File_System: emmc
+   Backup_Method: dd
+
+I:Unmounting main partitions...
+I:No recovery folder found. Using default folder.
+I:Loading package: TWRP (/data/media/TWRP/theme/ui.zip)
+I:Loading zip theme
+I:Loading package: TWRP (/twres/ui.xml)
+I:Load XML directly
+I:PageManager::LoadFileToBuffer loading filename: '/twres/languages/zh_TW.xml' directly
+I:PageManager::LoadFileToBuffer loading filename: '/twres/languages/zh_CN.xml' directly
+I:PageManager::LoadFileToBuffer loading filename: '/twres/languages/uk.xml' directly
+I:PageManager::LoadFileToBuffer loading filename: '/twres/languages/tr.xml' directly
+I:PageManager::LoadFileToBuffer loading filename: '/twres/languages/sv.xml' directly
+I:PageManager::LoadFileToBuffer loading filename: '/twres/languages/sl.xml' directly
+I:PageManager::LoadFileToBuffer loading filename: '/twres/languages/sk.xml' directly
+I:PageManager::LoadFileToBuffer loading filename: '/twres/languages/ru.xml' directly
+I:PageManager::LoadFileToBuffer loading filename: '/twres/languages/pt_PT.xml' directly
+I:PageManager::LoadFileToBuffer loading filename: '/twres/languages/pt_BR.xml' directly
+I:PageManager::LoadFileToBuffer loading filename: '/twres/languages/pl.xml' directly
+I:PageManager::LoadFileToBuffer loading filename: '/twres/languages/nl.xml' directly
+I:PageManager::LoadFileToBuffer loading filename: '/twres/languages/lk.xml' directly
+I:PageManager::LoadFileToBuffer loading filename: '/twres/languages/ja.xml' directly
+I:PageManager::LoadFileToBuffer loading filename: '/twres/languages/it.xml' directly
+I:PageManager::LoadFileToBuffer loading filename: '/twres/languages/id.xml' directly
+I:PageManager::LoadFileToBuffer loading filename: '/twres/languages/hu.xml' directly
+I:PageManager::LoadFileToBuffer loading filename: '/twres/languages/fr.xml' directly
+I:PageManager::LoadFileToBuffer loading filename: '/twres/languages/es.xml' directly
+I:PageManager::LoadFileToBuffer loading filename: '/twres/languages/en.xml' directly
+I:PageManager::LoadFileToBuffer loading filename: '/twres/languages/el.xml' directly
+I:PageManager::LoadFileToBuffer loading filename: '/twres/languages/de.xml' directly
+I:PageManager::LoadFileToBuffer loading filename: '/twres/languages/cz.xml' directly
+I:PageManager::LoadFileToBuffer loading filename: '/twres/languages/en.xml' directly
+parsing languageFile
+parsing languageFile done
+I:PageManager::LoadFileToBuffer loading filename: '/twres/ui.xml' directly
+I:Checking resolution...
+I:Scaling theme width 1.000000x and height 1.212500x, offsets x: 0 y: 80 w: 0 h: -80
+I:Loading resources...
+I:Failed to load image from indeterminate013, error -1
+I:Loading variables...
+I:Loading mouse cursor...
+I:Loading pages...
+I:Including file: /twres/portrait.xml...
+I:PageManager::LoadFileToBuffer loading filename: '/twres/portrait.xml' directly
+I:Loading resources...
+I:Loading variables...
+I:Loading mouse cursor...
+I:Loading pages...
+I:Loading page main
+I:Loading page main2
+I:Loading page install
+I:Loading page flash_confirm
+I:Loading page flash_zip
+I:Loading page flash_done
+I:Loading page flash_sleep_and_reboot
+I:Loading page flashimage_confirm
+I:Loading page clear_vars
+I:Loading page reboot_system_routine
+I:Loading page confirm_action
+I:Loading page action_page
+I:Loading page singleaction_page
+I:Loading page action_complete
+I:Loading page filecheck
+I:Loading page rebootcheck
+I:Loading page wipe
+I:Loading page advancedwipe
+I:Loading page formatdata
+I:Loading page formatdata_confirm
+I:Loading page checkpartitionlist
+I:Loading page partitionoptions
+I:Loading page refreshfilesystem
+I:Loading page selectfilesystem
+I:Loading page backup
+I:Loading page multiuser_warning
+I:Loading page backup_options
+I:Loading page backupname1
+I:Loading page backupname2
+I:Loading page backupencryption
+I:Loading page backupencryption2
+I:Loading page checkbackuppassword
+I:Loading page backup_run
+I:Loading page restore
+I:Unable to open '/data/media/TWRP/BACKUPS/SM-A146B'
+I:Loading page restore_force
+I:Unable to open '/data/media/TWRP/BACKUPS'
+I:Loading page restore_read
+I:Loading page restore_decrypt
+I:Loading page try_restore_decrypt
+I:Loading page restore_select
+I:Loading page renamebackup
+I:Loading page restore_run
+I:Loading page mount
+I:Loading page usb_mount
+I:Loading page usb_umount
+I:Loading page system_readonly_check
+I:Loading page fastbootreboot
+I:Loading page reboot
+I:Loading page installapp
+I:Loading page system_readonly
+I:Loading page settings
+I:Loading page settings_timezone
+I:Loading page settings_screen
+I:Loading page settings_vibration
+I:Loading page settings_language
+I:Loading page copylog
+I:Loading page advanced
+I:Loading page partsdcardsel
+I:Loading page partsdcardcheck
+I:Loading page partsdcard
+I:Loading page repackselect
+I:Loading page repackconfirm
+I:Loading page lock
+I:Loading page filemanagerlist
+I:Loading page filemanageroptions
+I:Loading page choosedestinationfolder
+I:Loading page filemanagerrenamefile
+I:Loading page filemanagerrenamefolder
+I:Loading page filemanagerchmod
+I:Loading page filemanagerconfirm
+I:Loading page filemanageraction
+I:Loading page decrypt
+I:Loading page decrypt_pattern
+I:Loading page decrypt_pin
+I:Loading page trydecrypt
+I:Loading page canceldecrypt
+I:Loading page terminalcommand
+I:Loading page fastboot
+I:Loading page sideload
+I:Loading page fixcontexts
+I:Loading page slideout
+I:Loading page select_storage
+I:Loading page select_language
+I:Loading page decrypt_users
+I:Loading page changeTwrpFolder
+I:Loading page restore_keymaster
+I:Set page: 'clear_vars'
+I:Set page: 'main2'
+I:Switching packages (TWRP)
+ro.boot.cm.param.offset=7340592
+ro.boot.em.did=200396cdcd172011
+ro.boot.em.model=SM-A146B
+ro.boot.em.status=0x0
+ro.boot.em.rdx_dump=false
+ro.boot.im.param.offset=7342864
+ro.boot.kg=0x1
+ro.boot.kg.ap=bbbb00000000000000000396cdcd1720
+ro.boot.kg.bit=11
+ro.boot.me.param.offset=7342944
+ro.boot.pr.param.offset=7343104
+ro.boot.rp=15
+ro.boot.sb.debug0=0x0,0x0,0x0,0x0
+ro.boot.sn.param.offset=7343024
+ro.boot.wb.hs=0e03
+ro.boot.wb.snapQB=104669705R
+ro.boot.asb=0
+ro.boot.bmt.param.offset=7340688
+ro.boot.sku.param.offset=7343184
+ro.boot.svb.ver=SVB1.0
+ro.boot.ucnt=7340640
+ro.boot.onsrc=MRST
+ro.boot.sales.param.offset=7340568
+ro.boot.ulcnt=1
+ro.boot.subpcb=0
+ro.boot.vbmeta.avb_ver=enforcing
+ro.boot.cp_dump.param.offset=7340676
+ro.boot.rststat=SOFT
+ro.boot.sec_atd.tty=/dev/ttySAC0
+ro.boot.selinux=enforcing
+ro.boot.bore_cnt=335
+ro.boot.ddr_size=6
+ro.boot.dtbo_idx=6
+ro.boot.hardware=s5e8535
+ro.boot.revision=7
+ro.boot.ucs_mode=0
+ro.boot.ap_serial=0x0396CDCD1720
+ro.boot.carrierid=INS
+ro.boot.carrierid.param.offset=7340596
+ro.boot.dram_info=01,08,10,6G
+ro.boot.fastbootd=false
+ro.boot.offreason.param.offset=7367424
+ro.boot.prototype.param.offset=7351040
+ro.boot.bootloader=A146BXXSFDZI2
+ro.boot.custom_type=0xc
+ro.boot.debug_level=0x4f4c
+ro.boot.boot_devices=13500000.ufs
+ro.boot.force_upload=0x0
+ro.boot.warranty_bit=1
+ro.boot.emmc_checksum=3
+ro.boot.hmac_mismatch=0
+ro.boot.cp_reserved_mem=off
+ro.boot.recovery_offset=7355136
+ro.boot.verifiedbootstate=orange
+ro.baseband=unknown
+ro.bootmode=unknown
+ro.hardware=s5e8535
+ro.revision=7
+ro.bootloader=A146BXXSFDZI2
+ro.boottime.adbd=5624877995
+ro.boottime.init=1141392537
+ro.boottime.init.modules=3123
+ro.boottime.init.selinux=57152539
+ro.boottime.init.first_stage=4215754881
+ro.boottime.init.cold_boot_wait=156
+ro.boottime.logd=5603696380
+ro.boottime.ueventd=5441791841
+ro.boottime.recovery=5622195187
+ro.boottime.watchdogd=5607727880
+ro.boottime.servicemanager=5612645534
+ro.boottime.hwservicemanager=5610837264
+ro.boottime.vndservicemanager=5615047957
+ro.odm.build.date=Sat Mar 15 15:12:20 UTC 2025
+ro.odm.build.date.utc=1742051540
+ro.odm.build.version.incremental=2
+ro.odm.build.fingerprint=samsung/twrp_a14x/a14x:12/SP2A.220405.004/2:eng/test-keys
+ro.product.odm.name=twrp_a14x
+ro.product.odm.brand=samsung
+ro.product.odm.model=SM-A146B
+ro.product.odm.device=a14x
+ro.product.odm.manufacturer=samsung
+ro.build.id=SP2A.220405.004
+ro.build.date=Sat Mar 15 15:12:20 UTC 2025
+ro.build.date.utc=1742051540
+ro.build.host=545b639b78f5
+ro.build.tags=test-keys
+ro.build.type=eng
+ro.build.user=jenkins
+ro.build.flavor=twrp_a14x-eng
+ro.build.display.id=twrp_a14x-eng 12 SP2A.220405.004 2 test-keys
+ro.build.product=a14x
+ro.build.version.sdk=32
+ro.build.version.base_os=
+ro.build.version.release=12
+ro.build.version.codename=REL
+ro.build.version.incremental=2
+ro.build.version.preview_sdk=0
+ro.build.version.all_codenames=REL
+ro.build.version.security_patch=2099-12-31
+ro.build.version.release_or_codename=12
+ro.build.version.preview_sdk_fingerprint=REL
+ro.build.version.min_supported_target_sdk=23
+ro.build.description=twrp_a14x-eng 12 SP2A.220405.004 2 test-keys
+ro.build.characteristics=default
+ro.secure=0
+ro.system.build.id=SP2A.220405.004
+ro.system.build.date=Sat Mar 15 15:12:20 UTC 2025
+ro.system.build.date.utc=1742051540
+ro.system.build.tags=test-keys
+ro.system.build.type=eng
+ro.system.build.version.sdk=32
+ro.system.build.version.release=12
+ro.system.build.version.incremental=2
+ro.system.build.version.release_or_codename=12
+ro.system.build.fingerprint=samsung/twrp_a14x/a14x:12/SP2A.220405.004/2:eng/test-keys
+ro.treble.enabled=false
+ro.product.cpu.abi=arm64-v8a
+ro.product.cpu.abilist=arm64-v8a,armeabi-v7a,armeabi
+ro.product.cpu.abilist32=armeabi-v7a,armeabi
+ro.product.cpu.abilist64=arm64-v8a
+ro.product.name=twrp_a14x
+ro.product.brand=samsung
+ro.product.build.id=SP2A.220405.004
+ro.product.build.date=Sat Mar 15 15:12:20 UTC 2025
+ro.product.build.date.utc=1742051540
+ro.product.build.tags=test-keys
+ro.product.build.type=eng
+ro.product.build.version.sdk=32
+ro.product.build.version.release=12
+ro.product.build.version.incremental=2
+ro.product.build.version.release_or_codename=12
+ro.product.build.fingerprint=samsung/twrp_a14x/a14x:12/SP2A.220405.004/2:eng/test-keys
+ro.product.model=SM-A146B
+ro.product.device=a14x
+ro.product.system.name=twrp_a14x
+ro.product.system.brand=samsung
+ro.product.system.model=SM-A146B
+ro.product.system.device=a14x
+ro.product.system.manufacturer=samsung
+ro.product.product.name=twrp_a14x
+ro.product.product.brand=samsung
+ro.product.product.model=SM-A146B
+ro.product.product.device=a14x
+ro.product.product.manufacturer=samsung
+ro.product.system_ext.name=twrp_a14x
+ro.product.system_ext.brand=samsung
+ro.product.system_ext.model=SM-A146B
+ro.product.system_ext.device=a14x
+ro.product.system_ext.manufacturer=samsung
+ro.product.manufacturer=samsung
+ro.debuggable=1
+ro.system_ext.build.id=SP2A.220405.004
+ro.system_ext.build.date=Sat Mar 15 15:12:20 UTC 2025
+ro.system_ext.build.date.utc=1742051540
+ro.system_ext.build.tags=test-keys
+ro.system_ext.build.type=eng
+ro.system_ext.build.version.sdk=32
+ro.system_ext.build.version.release=12
+ro.system_ext.build.version.incremental=2
+ro.system_ext.build.version.release_or_codename=12
+ro.system_ext.build.fingerprint=samsung/twrp_a14x/a14x:12/SP2A.220405.004/2:eng/test-keys
+ro.actionable_compatible_property.enabled=true
+ro.vendor.build.id=SP2A.220405.004
+ro.vendor.build.date=Sat Mar 15 15:12:20 UTC 2025
+ro.vendor.build.date.utc=1742051540
+ro.vendor.build.tags=test-keys
+ro.vendor.build.type=eng
+ro.vendor.build.version.sdk=32
+ro.vendor.build.version.release=12
+ro.vendor.build.version.incremental=2
+ro.vendor.build.version.release_or_codename=12
+ro.vendor.build.fingerprint=samsung/twrp_a14x/a14x:12/SP2A.220405.004/2:eng/test-keys
+ro.vendor.product.cpu.abilist=arm64-v8a,armeabi-v7a,armeabi
+ro.vendor.product.cpu.abilist32=armeabi-v7a,armeabi
+ro.vendor.product.cpu.abilist64=arm64-v8a
+ro.product.board=s5e8535
+ro.product.vendor.name=twrp_a14x
+ro.product.vendor.brand=samsung
+ro.product.vendor.model=SM-A146B
+ro.product.vendor.device=a14x
+ro.product.vendor.manufacturer=samsung
+ro.cold_boot_done=true
+ro.bionic.arch=arm64
+ro.bionic.2nd_arch=arm
+ro.bionic.cpu_variant=cortex-a53
+ro.bionic.2nd_cpu_variant=cortex-a53
+ro.dalvik.vm.native.bridge=0
+ro.zygote=zygote64_32
+dalvik.vm.isa.arm.variant=cortex-a53
+dalvik.vm.isa.arm.features=default
+dalvik.vm.isa.arm64.variant=cortex-a53
+dalvik.vm.isa.arm64.features=default
+dalvik.vm.dexopt.secondary=true
+dalvik.vm.dexopt.thermal-cutoff=2
+dalvik.vm.usejit=true
+dalvik.vm.madvise.artfile.size=4294967295
+dalvik.vm.madvise.odexfile.size=104857600
+dalvik.vm.madvise.vdexfile.size=104857600
+dalvik.vm.lockprof.threshold=500
+dalvik.vm.dex2oat-Xms=64m
+dalvik.vm.dex2oat-Xmx=512m
+dalvik.vm.minidebuginfo=true
+dalvik.vm.appimageformat=lz4
+dalvik.vm.usejitprofiles=true
+dalvik.vm.image-dex2oat-Xms=64m
+dalvik.vm.image-dex2oat-Xmx=64m
+dalvik.vm.image-dex2oat-filter=extract
+dalvik.vm.dex2oat-minidebuginfo=true
+dalvik.vm.dex2oat-max-image-block-size=524288
+dalvik.vm.dex2oat-resolve-startup-strings=true
+dalvik.vm.dex2oat-updatable-bcp-packages-file=/system/etc/updatable-bcp-packages.txt
+persist.sys.dalvik.vm.lib.2=libart.so
+debug.atrace.tags.enableflags=0
+ro.twrp.boot=1
+ro.twrp.version=3.7.1_12-AshutoshCodeSpace
+ro.twrp.fastbootd=0
+ro.wifi.channels=
+ro.allow.mock.location=1
+ro.build.selinux=1
+ro.iorapd.enable=true
+ro.kernel.android.checkjni=1
+ro.kernel.version=5.15
+ro.system.product.cpu.abilist=arm64-v8a,armeabi-v7a,armeabi
+ro.system.product.cpu.abilist32=armeabi-v7a,armeabi
+ro.system.product.cpu.abilist64=arm64-v8a
+ro.display.series=Samsung Galaxy A14 5G (Exynos 1330)
+ro.postinstall.fstab.prefix=/system
+fbe.contents=aes-256-xts
+fbe.filenames=aes-256-cts:v2+inlinecrypt_optimized+wrappedkey_v0
+twrp.super.symlinks_created=true
+twrp.crash_counter=0
+twrp.action_complete=0
+fstab.additional=1
+metadata.contents=aes-256-xts
+metadata.filenames=wrappedkey_v0
+keymaster_ver=
+ro.boot.fstab_suffix=s5e8535
+ro.boot.dynamic_partitions=true
+ro.hwui.use_vulkan=
+ro.board.platform=universal8535
+ro.build.ab_update=false
+pm.dexopt.ab-ota=speed-profile
+pm.dexopt.shared=speed
+pm.dexopt.cmdline=verify
+pm.dexopt.install=speed-profile
+pm.dexopt.inactive=verify
+pm.dexopt.bg-dexopt=speed-profile
+pm.dexopt.first-boot=extract
+pm.dexopt.install-bulk=speed-profile
+pm.dexopt.install-fast=skip
+pm.dexopt.install-bulk-secondary=verify
+pm.dexopt.install-bulk-downgraded=verify
+pm.dexopt.install-bulk-secondary-downgraded=extract
+ro.build.fingerprint=samsung/twrp_a14x/a14x:12/SP2A.220405.004/2:eng/test-keys
+ro.gsid.image_running=0
+gsid.image_installed=0
+hwservicemanager.ready=true
+sys.init.perf_lsm_hooks=1
+init.svc.logd=running
+init.svc.ueventd=running
+init.svc.recovery=running
+init.svc.watchdogd=running
+init.svc.servicemanager=running
+init.svc.hwservicemanager=running
+init.svc.vndservicemanager=running
+init.svc.adbd=restarting
+init.svc_debug_pid.adbd=320
+init.svc_debug_pid.logd=311
+init.svc_debug_pid.ueventd=301
+init.svc_debug_pid.recovery=316
+init.svc_debug_pid.watchdogd=312
+init.svc_debug_pid.servicemanager=314
+init.svc_debug_pid.hwservicemanager=313
+init.svc_debug_pid.vndservicemanager=315
+ro.logd.kernel=true
+persist.debug.dalvik.vm.core_platform_api_policy=just-warn
+pm.dexopt.post-boot=extract
+pm.dexopt.boot-after-ota=extract
+ro.property_service.version=2
+ro.minui.pixel_format=RGBX_8888
+ro.minui.overscan_percent=0
+ro.boot.serialno=RZCW318QW4X
+ro.serialno=RZCW318QW4X
+service.adb.root=1
+external_storage.projid.enabled=1
+external_storage.casefold.enabled=1
+external_storage.sdcardfs.enabled=0
+dev.mnt.blk.odm=
+dev.mnt.blk.data=sda
+dev.mnt.blk.cache=sda
+dev.mnt.blk.sdcard=sda
+dev.mnt.blk.vendor=
+dev.mnt.blk.system_dlkm=
+dev.mnt.blk.system_root=
+net.bt.name=Android
+persist.sys.usb.config=adb
+persist.sys.disable_rescue=true
+persist.traced.enable=1
+sys.usb.config=adb
+sys.usb.configfs=1
+sys.usb.controller=13200000.dwc3
+ro.odm.build.id=SP2A.220405.004
+ro.odm.build.tags=test-keys
+ro.odm.build.type=eng
+ro.odm.build.version.sdk=32
+ro.odm.build.version.release=12
+ro.odm.build.version.release_or_codename=12
+ro.odm.product.cpu.abilist=arm64-v8a,armeabi-v7a,armeabi
+ro.odm.product.cpu.abilist32=armeabi-v7a,armeabi
+ro.odm.product.cpu.abilist64=arm64-v8a
+ro.vendor.build.security_patch=2099-12-31
+
+I:Overriding ro.build.date.utc with value: "0"
+I:Overriding ro.bootimage.build.date.utc with value: "0"
+I:Overriding ro.vendor.build.date.utc with value: "0"
+I:Overriding ro.system.build.date.utc with value: "0"
+I:Overriding ro.system_ext.build.date.utc with value: "0"
+I:Overriding ro.product.build.date.utc with value: "0"
+I:Overriding ro.odm.build.date.utc with value: "0"
+Updating partition details...
+I:checking for twrp app
+I:Data backup size is 0MB, free: 110635MB.
+...done
+tw_get_context got selinux context: u:object_r:unlabeled:s0, file: /data/media
+I:Got default contexts and file mode for storage files.
+SELinux contexts loaded from /file_contexts
+Full SELinux support is present.
+I:No recovery folder found. Using default folder.
+I:Switching packages (TWRP)
+
+
+Partition Logs:
+/system_root | /dev/block/dm-0 | Size: 5076MB Used: 5076MB Free: 0MB Backup Size: 5076MB
+   Flags: Can_Be_Mounted IsPresent Mount_Read_Only Is_Super 
+   Primary_Block_Device: /dev/block/dm-0
+   Display_Name: System
+   Storage_Name: System
+   Backup_Path: /system_root
+   Backup_Name: system
+   Backup_Display_Name: System
+   Storage_Path: /system_root
+   Current_File_System: erofs
+   Fstab_File_System: erofs
+   Backup_Method: files
+
+/vendor | /dev/block/dm-4 | Size: 643MB Used: 643MB Free: 0MB Backup Size: 643MB
+   Flags: Can_Be_Mounted IsPresent Mount_Read_Only Is_Super 
+   Primary_Block_Device: /dev/block/dm-4
+   Display_Name: Vendor
+   Storage_Name: Vendor
+   Backup_Path: /vendor
+   Backup_Name: vendor
+   Backup_Display_Name: Vendor
+   Storage_Path: /vendor
+   Current_File_System: erofs
+   Fstab_File_System: erofs
+   Backup_Method: files
+
+/product | /dev/block/dm-2 | Size: 1799MB Used: 1799MB Free: 0MB Backup Size: 1799MB
+   Flags: Can_Be_Mounted IsPresent Mount_Read_Only Is_Super 
+   Primary_Block_Device: /dev/block/dm-2
+   Display_Name: Product
+   Storage_Name: Product
+   Backup_Path: /product
+   Backup_Name: Product
+   Backup_Display_Name: Product
+   Storage_Path: /product
+   Current_File_System: erofs
+   Fstab_File_System: erofs
+   Backup_Method: files
+
+/odm | /dev/block/dm-1 | Size: 1MB Used: 1MB Free: 0MB Backup Size: 1MB
+   Flags: Can_Be_Mounted IsPresent Mount_Read_Only Is_Super 
+   Primary_Block_Device: /dev/block/dm-1
+   Display_Name: ODM
+   Storage_Name: ODM
+   Backup_Path: /odm
+   Backup_Name: ODM
+   Backup_Display_Name: ODM
+   Storage_Path: /odm
+   Current_File_System: erofs
+   Fstab_File_System: erofs
+   Backup_Method: files
+
+/boot | /dev/block/sda15 | Size: 64MB
+   Flags: Can_Be_Backed_Up IsPresent Can_Flash_Img 
+   Primary_Block_Device: /dev/block/sda15
+   Display_Name: Boot
+   Storage_Name: boot
+   Backup_Path: /boot
+   Backup_Name: boot
+   Backup_Display_Name: Boot
+   Storage_Path: /boot
+   Current_File_System: emmc
+   Fstab_File_System: emmc
+   Backup_Method: dd
+
+/recovery | /dev/block/sda18 | Size: 96MB
+   Flags: Can_Be_Backed_Up IsPresent Can_Flash_Img 
+   Primary_Block_Device: /dev/block/sda18
+   Display_Name: Recovery
+   Storage_Name: recovery
+   Backup_Path: /recovery
+   Backup_Name: recovery
+   Backup_Display_Name: Recovery
+   Storage_Path: /recovery
+   Current_File_System: emmc
+   Fstab_File_System: emmc
+   Backup_Method: dd
+
+/cache | /dev/block/sda35 | Size: 177MB Used: 0MB Free: 177MB Backup Size: 0MB
+   Flags: Can_Be_Mounted Can_Be_Wiped Can_Be_Backed_Up Wipe_During_Factory_Reset Wipe_Available_in_GUI IsPresent 
+   Primary_Block_Device: /dev/block/sda35
+   Display_Name: Cache
+   Storage_Name: Cache
+   Backup_Path: /cache
+   Backup_Name: cache
+   Backup_Display_Name: Cache
+   Storage_Path: /cache
+   Current_File_System: ext4
+   Fstab_File_System: ext4
+   Backup_Method: files
+
+/sdcard | /dev/block/mmcblk0p1 | Size: 112449MB Used: 1814MB Free: 110635MB Backup Size: 1814MB
+   Flags: Can_Be_Mounted Can_Be_Wiped Wipe_Available_in_GUI Removable IsPresent Is_Storage 
+   Primary_Block_Device: /dev/block/mmcblk0p1
+   Display_Name: sdcard
+   Storage_Name: sdcard
+   Backup_Path: /sdcard
+   Backup_Name: sdcard
+   Backup_Display_Name: sdcard
+   Storage_Path: /sdcard
+   Current_File_System: vfat
+   Fstab_File_System: vfat
+   Backup_Method: files
+   MTP_Storage_ID: 65537
+
+/efs | /dev/block/sda1 | Size: 11MB Used: 2MB Free: 9MB Backup Size: 2MB
+   Flags: Can_Be_Mounted Can_Be_Wiped Can_Be_Backed_Up IsPresent 
+   Primary_Block_Device: /dev/block/sda1
+   Display_Name: EFS
+   Storage_Name: efs
+   Backup_Path: /efs
+   Backup_Name: efs
+   Backup_Display_Name: efs
+   Storage_Path: /efs
+   Current_File_System: ext4
+   Fstab_File_System: ext4
+   Backup_Method: files
+
+/sec_efs | /dev/block/sda2 | Size: 11MB Used: 1MB Free: 10MB Backup Size: 1MB
+   Flags: Can_Be_Mounted Can_Be_Wiped Can_Be_Backed_Up IsPresent 
+   Primary_Block_Device: /dev/block/sda2
+   Display_Name: Sec EFS
+   Storage_Name: sec_efs
+   Backup_Path: /sec_efs
+   Backup_Name: sec_efs
+   Backup_Display_Name: sec_efs
+   Storage_Path: /sec_efs
+   Current_File_System: ext4
+   Fstab_File_System: ext4
+   Backup_Method: files
+
+/modem | /dev/block/sda19 | Size: 70MB
+   Flags: Can_Be_Backed_Up IsPresent 
+   Primary_Block_Device: /dev/block/sda19
+   Display_Name: Modem
+   Storage_Name: modem
+   Backup_Path: /modem
+   Backup_Name: modem
+   Backup_Display_Name: modem
+   Storage_Path: /modem
+   Current_File_System: emmc
+   Fstab_File_System: emmc
+   Backup_Method: dd
+
+/misc | /dev/block/sda23 | Size: 1MB
+   Flags: IsPresent 
+   Primary_Block_Device: /dev/block/sda23
+   Display_Name: misc
+   Storage_Name: misc
+   Backup_Path: /misc
+   Backup_Name: misc
+   Backup_Display_Name: misc
+   Storage_Path: /misc
+   Current_File_System: emmc
+   Fstab_File_System: emmc
+   Backup_Method: dd
+
+/dtbo | /dev/block/sda13 | Size: 8MB
+   Flags: Can_Be_Backed_Up IsPresent Can_Flash_Img 
+   Primary_Block_Device: /dev/block/sda13
+   Display_Name: Dtbo
+   Storage_Name: dtbo
+   Backup_Path: /dtbo
+   Backup_Name: dtbo
+   Backup_Display_Name: dtbo
+   Storage_Path: /dtbo
+   Current_File_System: emmc
+   Fstab_File_System: emmc
+   Backup_Method: dd
+
+/prism | /dev/block/sda33 | Size: 635MB Used: 459MB Free: 175MB Backup Size: 459MB
+   Flags: Can_Be_Mounted Can_Be_Wiped IsPresent 
+   Primary_Block_Device: /dev/block/sda33
+   Display_Name: prism
+   Storage_Name: prism
+   Backup_Path: /prism
+   Backup_Name: prism
+   Backup_Display_Name: prism
+   Storage_Path: /prism
+   Current_File_System: ext4
+   Fstab_File_System: ext4
+   Backup_Method: files
+
+/optics | /dev/block/sda34 | Size: 28MB Used: 0MB Free: 28MB Backup Size: 0MB
+   Flags: Can_Be_Mounted Can_Be_Wiped IsPresent 
+   Primary_Block_Device: /dev/block/sda34
+   Display_Name: optics
+   Storage_Name: optics
+   Backup_Path: /optics
+   Backup_Name: optics
+   Backup_Display_Name: optics
+   Storage_Path: /optics
+   Current_File_System: ext4
+   Fstab_File_System: ext4
+   Backup_Method: files
+
+/vbmeta_system | /dev/block/sda27 | Size: 0MB
+   Flags: Can_Be_Backed_Up IsPresent Can_Flash_Img 
+   Primary_Block_Device: /dev/block/sda27
+   Display_Name: VBMeta_system
+   Storage_Name: vbmeta_system
+   Backup_Path: /vbmeta_system
+   Backup_Name: vbmeta_system
+   Backup_Display_Name: vbmeta_system
+   Storage_Path: /vbmeta_system
+   Current_File_System: emmc
+   Fstab_File_System: emmc
+   Backup_Method: dd
+
+/vendor_boot | /dev/block/sda17 | Size: 32MB
+   Flags: Can_Be_Backed_Up IsPresent Can_Flash_Img 
+   Primary_Block_Device: /dev/block/sda17
+   Display_Name: Vendor Boot
+   Storage_Name: vendor_boot
+   Backup_Path: /vendor_boot
+   Backup_Name: vendor_boot
+   Backup_Display_Name: vendor_boot
+   Storage_Path: /vendor_boot
+   Current_File_System: emmc
+   Fstab_File_System: emmc
+   Backup_Method: dd
+
+/vbmeta_samsung |  | Size: 0MB
+   Flags: 
+   Primary_Block_Device: /dev/block/by-name/vbmeta_samsung
+   Display_Name: vbmeta_samsung
+   Storage_Name: vbmeta_samsung
+   Backup_Path: /vbmeta_samsung
+   Backup_Name: vbmeta_samsung
+   Backup_Display_Name: vbmeta_samsung
+   Storage_Path: /vbmeta_samsung
+   Current_File_System: emmc
+   Fstab_File_System: emmc
+   Backup_Method: dd
+
+/vendor_dlkm | /dev/block/dm-5 | Size: 0MB Used: 0MB Free: 0MB Backup Size: 0MB
+   Flags: Can_Be_Mounted IsPresent Mount_Read_Only Is_Super 
+   Primary_Block_Device: /dev/block/dm-5
+   Display_Name: Vendor DLKM
+   Storage_Name: Vendor DLKM
+   Backup_Path: /vendor_dlkm
+   Backup_Name: vendor_dlkm
+   Backup_Display_Name: Vendor DLKM
+   Storage_Path: /vendor_dlkm
+   Current_File_System: erofs
+   Fstab_File_System: erofs
+   Backup_Method: files
+
+/system_dlkm | /dev/block/dm-3 | Size: 0MB Used: 0MB Free: 0MB Backup Size: 0MB
+   Flags: Can_Be_Mounted IsPresent Mount_Read_Only Is_Super 
+   Primary_Block_Device: /dev/block/dm-3
+   Display_Name: system_dlkm
+   Storage_Name: system_dlkm
+   Backup_Path: /system_dlkm
+   Backup_Name: system_dlkm
+   Backup_Display_Name: system_dlkm
+   Storage_Path: /system_dlkm
+   Current_File_System: erofs
+   Fstab_File_System: erofs
+   Backup_Method: files
+
+/init_boot | /dev/block/sda16 | Size: 16MB
+   Flags: Can_Be_Backed_Up IsPresent Can_Flash_Img 
+   Primary_Block_Device: /dev/block/sda16
+   Display_Name: Init Boot
+   Storage_Name: init_boot
+   Backup_Path: /init_boot
+   Backup_Name: init_boot
+   Backup_Display_Name: Init Boot
+   Storage_Path: /init_boot
+   Current_File_System: emmc
+   Fstab_File_System: emmc
+   Backup_Method: dd
+
+/cp_debug | /dev/block/sda20 | Size: 7MB
+   Flags: Can_Be_Backed_Up IsPresent 
+   Primary_Block_Device: /dev/block/sda20
+   Display_Name: CP Debug
+   Storage_Name: CP Debug
+   Backup_Path: /cp_debug
+   Backup_Name: cp_debug
+   Backup_Display_Name: CP Debug
+   Storage_Path: /cp_debug
+   Current_File_System: emmc
+   Fstab_File_System: emmc
+   Backup_Method: dd
+
+/external_sd | /dev/block/mmcblk0p1 | Size: 30534MB Used: 1082MB Free: 29451MB Backup Size: 1082MB
+   Flags: Can_Be_Mounted Can_Be_Wiped Wipe_Available_in_GUI Removable IsPresent Is_Storage 
+   Primary_Block_Device: /dev/block/mmcblk0p1
+   Alternate_Block_Device: /dev/block/mmcblk0
+   Display_Name: External SDCard
+   Storage_Name: External SDCard
+   Backup_Path: /external_sd
+   Backup_Name: external_sd
+   Backup_Display_Name: External SDCard
+   Storage_Path: /external_sd
+   Current_File_System: vfat
+   Fstab_File_System: vfat
+   Backup_Method: files
+   MTP_Storage_ID: 65538
+
+/odm_image | /dev/block/dm-1 | Size: 1MB
+   Flags: IsPresent Can_Flash_Img 
+   Primary_Block_Device: /dev/block/dm-1
+   Display_Name: Odm Image
+   Storage_Name: Odm Image
+   Backup_Path: /odm_image
+   Backup_Name: odm_image
+   Backup_Display_Name: Odm Image
+   Storage_Path: /odm_image
+   Current_File_System: emmc
+   Fstab_File_System: emmc
+   Backup_Method: dd
+
+/optics_image | /dev/block/sda34 | Size: 30MB
+   Flags: Can_Be_Backed_Up IsPresent Can_Flash_Img 
+   Primary_Block_Device: /dev/block/sda34
+   Display_Name: Optics Image
+   Storage_Name: Optics Image
+   Backup_Path: /optics_image
+   Backup_Name: optics_image
+   Backup_Display_Name: Optics Image
+   Storage_Path: /optics_image
+   Current_File_System: emmc
+   Fstab_File_System: emmc
+   Backup_Method: dd
+
+/prism_image | /dev/block/sda33 | Size: 656MB
+   Flags: Can_Be_Backed_Up IsPresent Can_Flash_Img 
+   Primary_Block_Device: /dev/block/sda33
+   Display_Name: Prism Image
+   Storage_Name: Prism Image
+   Backup_Path: /prism_image
+   Backup_Name: prism_image
+   Backup_Display_Name: Prism Image
+   Storage_Path: /prism_image
+   Current_File_System: emmc
+   Fstab_File_System: emmc
+   Backup_Method: dd
+
+/product_image | /dev/block/dm-2 | Size: 1828MB
+   Flags: IsPresent Can_Flash_Img 
+   Primary_Block_Device: /dev/block/dm-2
+   Display_Name: Product Image
+   Storage_Name: Product Image
+   Backup_Path: /product_image
+   Backup_Name: product_image
+   Backup_Display_Name: Product Image
+   Storage_Path: /product_image
+   Current_File_System: emmc
+   Fstab_File_System: emmc
+   Backup_Method: dd
+
+/system_dlkm_image | /dev/block/dm-3 | Size: 0MB
+   Flags: IsPresent Can_Flash_Img 
+   Primary_Block_Device: /dev/block/dm-3
+   Display_Name: System_dlkm Image
+   Storage_Name: System_dlkm Image
+   Backup_Path: /system_dlkm_image
+   Backup_Name: system_dlkm_image
+   Backup_Display_Name: System_dlkm Image
+   Storage_Path: /system_dlkm_image
+   Current_File_System: emmc
+   Fstab_File_System: emmc
+   Backup_Method: dd
+
+/system_image | /dev/block/dm-0 | Size: 5157MB
+   Flags: IsPresent Can_Flash_Img 
+   Primary_Block_Device: /dev/block/dm-0
+   Display_Name: System Image
+   Storage_Name: System Image
+   Backup_Path: /system_image
+   Backup_Name: system_image
+   Backup_Display_Name: System Image
+   Storage_Path: /system_image
+   Current_File_System: emmc
+   Fstab_File_System: emmc
+   Backup_Method: dd
+
+/up_param | /dev/block/sda6 | Size: 8MB
+   Flags: Can_Be_Backed_Up IsPresent 
+   Primary_Block_Device: /dev/block/sda6
+   Display_Name: Param
+   Storage_Name: Param
+   Backup_Path: /up_param
+   Backup_Name: up_param
+   Backup_Display_Name: Param
+   Storage_Path: /up_param
+   Current_File_System: emmc
+   Fstab_File_System: emmc
+   Backup_Method: dd
+
+/usb-otg |  | Size: 0MB Used: 0MB Free: 0MB Backup Size: 0MB
+   Flags: Can_Be_Mounted Can_Be_Wiped Wipe_Available_in_GUI Removable Is_Storage 
+   Primary_Block_Device: /dev/block/sdf1
+   Alternate_Block_Device: /dev/block/sdf
+   Display_Name: USB-OTG
+   Storage_Name: USB-OTG
+   Backup_Path: /usb-otg
+   Backup_Name: usb-otg
+   Backup_Display_Name: USB-OTG
+   Storage_Path: /usb-otg
+   Current_File_System: vfat
+   Fstab_File_System: vfat
+   Backup_Method: files
+   MTP_Storage_ID: 65539
+
+/vbmeta | /dev/block/sda26 | Size: 0MB
+   Flags: Can_Be_Backed_Up IsPresent Can_Flash_Img 
+   Primary_Block_Device: /dev/block/sda26
+   Display_Name: VBMeta
+   Storage_Name: VBMeta
+   Backup_Path: /vbmeta
+   Backup_Name: vbmeta
+   Backup_Display_Name: VBMeta
+   Storage_Path: /vbmeta
+   Current_File_System: emmc
+   Fstab_File_System: emmc
+   Backup_Method: dd
+
+/vendor_dlkm_image | /dev/block/dm-5 | Size: 0MB
+   Flags: IsPresent Can_Flash_Img 
+   Primary_Block_Device: /dev/block/dm-5
+   Display_Name: Vendor_dlkm Image
+   Storage_Name: Vendor_dlkm Image
+   Backup_Path: /vendor_dlkm_image
+   Backup_Name: vendor_dlkm_image
+   Backup_Display_Name: Vendor_dlkm Image
+   Storage_Path: /vendor_dlkm_image
+   Current_File_System: emmc
+   Fstab_File_System: emmc
+   Backup_Method: dd
+
+/vendor_image | /dev/block/dm-4 | Size: 653MB
+   Flags: IsPresent Can_Flash_Img 
+   Primary_Block_Device: /dev/block/dm-4
+   Display_Name: Vendor Image
+   Storage_Name: Vendor Image
+   Backup_Path: /vendor_image
+   Backup_Name: vendor_image
+   Backup_Display_Name: Vendor Image
+   Storage_Path: /vendor_image
+   Current_File_System: emmc
+   Fstab_File_System: emmc
+   Backup_Method: dd
+
+/metadata | /dev/block/sda28 | Size: 26MB Used: 0MB Free: 26MB Backup Size: 0MB
+   Flags: Can_Be_Mounted Can_Be_Wiped Wipe_Available_in_GUI IsPresent 
+   Primary_Block_Device: /dev/block/sda28
+   Display_Name: Metadata
+   Storage_Name: Metadata
+   Backup_Path: /metadata
+   Backup_Name: metadata
+   Backup_Display_Name: Metadata
+   Storage_Path: /metadata
+   Current_File_System: ext4
+   Fstab_File_System: ext4
+   Backup_Method: files
+   Mount_Flags: 1046, Mount_Options: noauto_da_alloc,discard,journal_checksum,data=ordered
+
+/data | /dev/block/sda38 | Size: 112449MB Used: 0MB Free: 110635MB Backup Size: 0MB
+   Flags: Can_Be_Mounted Can_Be_Wiped Can_Be_Backed_Up Wipe_During_Factory_Reset Wipe_Available_in_GUI IsPresent Has_Data_Media Can_Encrypt_Backup Use_Userdata_Encryption Is_Storage Is_Settings_Storage 
+   Symlink_Path: /data/media
+   Symlink_Mount_Point: /sdcard
+   Primary_Block_Device: /dev/block/sda38
+   Display_Name: Data
+   Storage_Name: Internal Storage
+   Backup_Path: /data
+   Backup_Name: data
+   Backup_Display_Name: Data
+   Storage_Path: /data/media
+   Current_File_System: f2fs
+   Fstab_File_System: f2fs
+   Backup_Method: files
+   Mount_Flags: 1030, Mount_Options: discard,usrquota,grpquota,fsync_mode=nobarrier,reserve_root=32768,resgid=5678,inlinecrypt
+   MTP_Storage_ID: 65540
+   Metadata Key Directory: /metadata/vold/metadata_encryption
+
+/super | /dev/block/by-name/super | Size: 7904MB
+   Flags: Can_Be_Backed_Up IsPresent Can_Flash_Img 
+   Alternate_Block_Device: /dev/block/by-name/super
+   Display_Name: super
+   Backup_Path: /super
+   Backup_Name: super
+   Backup_Display_Name: Super (system vendor product odm)
+   Current_File_System: emmc
+   Backup_Method: dd
+
+I:No recovery folder found. Using default folder.
+I:Attempt to load settings from settings file...
+I:InfoManager file '.twrps' not found.
+I:No recovery folder found. Using default folder.
+I:Backup folder set to '/data/media/TWRP/BACKUPS/SM-A146B'
+I:Version number saved to '/cache/recovery/.version'
+I:Unable to mount '/external_sd'
+I:Actual block device: '/dev/block/mmcblk0p1', current file system: 'vfat'
+I:Unable to mount '/usb-otg'
+I:Actual block device: '', current file system: 'vfat'
+I:TWFunc::Set_Brightness: Setting brightness control to 255
+I:Starting MTP
+I:Cannot find file /sys/class/android_usb/android0/idVendor
+I:Cannot find file /sys/class/android_usb/android0/idProduct
+I:sending message to add 65537 '/sdcard' 'sdcard'
+I:[MTP] Starting MTP
+I:Message sent, add storage ID: 65537 '/sdcard'
+I:Unable to mount '/external_sd'
+I:Actual block device: '/dev/block/mmcblk0p1', current file system: 'vfat'
+I:sending message to add 65540 '/data/media' 'Internal Storage'
+I:Message sent, add storage ID: 65540 '/data/media'
+MTP Enabled
+I:Starting Adb Backup FIFO
+I:PageManager::LoadFileToBuffer loading filename: '/twres/languages/en.xml' directly
+parsing languageFile
+parsing languageFile done
+I:Translating partition display names
+I:No recovery folder found. Using default folder.
+I:Backup folder set to '/data/media/TWRP/BACKUPS/SM-A146B'
+I:checking for twrp app
+I:App not installed
+I:Switching packages (TWRP)
+I:Set page: 'main'
+I:Set page: 'clear_vars'
+I:Set page: 'main2'
+I:[MTP] created new mtpserver object
+I:[MTP] mtppipe add storage 65537 '/sdcard'
+I:[MTP] mtppipe add storage 65540 '/data/media'
+I:Set page: 'advanced'
+I:Set page: 'sideload'
+I:Set page: 'action_page'
+I:operation_start: 'Sideload'
+Starting ADB sideload feature...
+I:Cannot find file /sys/class/android_usb/android0/idVendor
+I:Cannot find file /sys/class/android_usb/android0/idProduct
+I:Disabling MTP
+minadbd I 12-17 23:06:27   402   404 usb_ffs.cpp:275] opening control endpoint /dev/usb-ffs/adb/ep0
+minadbd I 12-17 23:06:27   402   404 usb.cpp:152] UsbFfsConnection constructed
+minadbd I 12-17 23:06:27   402   405 usb.cpp:259] UsbFfs-monitor thread spawned
+minadbd I 12-17 23:06:27   402   405 usb.cpp:298] USB event: FUNCTIONFS_BIND
+minadbd I 12-17 23:06:27   402   405 usb.cpp:298] USB event: FUNCTIONFS_ENABLE
+minadbd I 12-17 23:06:27   402   407 usb.cpp:405] UsbFfs-worker thread spawned
+minadbd I 12-17 23:06:27   402   402 adb.cpp:141] UsbFfs: already offline
+minadbd I 12-17 23:06:27   402   402 adb.cpp:358] authentication not required
+I:TWFunc::Set_Brightness: Setting brightness control to 5
+I:TWFunc::Set_Brightness: Setting brightness control to 0
+minadbd I 12-17 23:07:38   402   443 minadbd_services.cpp:111] sideload-host file size 5510535097, block size 65536
+Installing zip file '/sideload/package.zip'
+unknown fuse request opcode 2016
+Unmounting System...
+I:Update binary zip
+Verifying package compatibility...
+Package doesn't contain compatibility.zip entry
+I:Extracting updater binary 'META-INF/com/google/android/update-binary'
+I:Zip does not contain SELinux file_contexts file in its root.
+D64: base64 -d
+unknown fuse request opcode 2016
+unknown fuse request opcode 2016
+arm64-v8a: /system/bin/sh
+------------Device INFO------------
+BOOTMODE=false
+ARCH=arm64-v8a
+API=35
+ABI=arm
+ABILONG=arm64-v8a
+PROC=s5e8535
+arch=arm64
+arch32=arm
+is64bit=true
+status=Permissive
+encrypted=false
+dynamic_partitions=true
+virtual_partitions=false
+free_root=1669160960
+free_system=0
+free_vendor=0
+------------Setup INFO------------
+CUSTOM_SETUP=0
+TMP=/dev/tmp445
+installzip=/sideload/package.zip
+di_version=5.5-Z
+main_version=5.5
+----------------------------------
+unknown fuse request opcode 2016
+unknown fuse request opcode 2016
+---------Installer Configs----------
+import_addons=on
+extraction_speed=default
+apex_mount=
+ensure_rw=
+devices=
+magisk_support=
+overwrite_symlinks=
+dalvik_memory=
+off_readonly=
+permissions=
+framework_res=
+devices_alert=
+-----------------------------------
+unknown fuse request opcode 2016
+unknown fuse request opcode 2016
+unknown fuse request opcode 2016
+unknown fuse request opcode 2016
+----------------Running SCRIPTs------------
+ 
+Welcome to ReCoreUI Installer!
+ 
+ReCoreUI  8.5  for Galaxy A14 5G  
+ 
+ReCoreUI is coded by @KrrishJaat 
+ 
+Build: 8.5
+Installing ROM.... .It will take some time.
+Do not cancel or force reboot until installation is complete.
+unknown fuse request opcode 2016
+
+7-Zip (a) 24.06 (arm64) : Copyright (c) 1999-2024 Igor Pavlov, 2016-2023 Tino Reichardt : 2024-05-26
+ 64-bit arm_v:8-A locale=C.UTF-8 Threads:8 OPEN_MAX:1024, ASM
+
+Scanning the drive for archives:
+  0M Scan /sideload/                    1 file, 5510535097 bytes (5256 MiB)
+
+Extracting archive: /sideload/package.zip
+unknown fuse request opcode 2016
+--
+Path = /sideload/package.zip
+Type = zip
+Physical Size = 5510535097
+64-bit = +
+Comment = signed by SignApk
+Characteristics = Zip64
+
+  0%    - super.img
+  0%      1%      2%      3%      4%      5%      6%      7%      8%      9%     10%     11%     12%     13%     14%     15%     16%     17%     18%     19%     20%     21%     22%     23%     24%     25%     26%     27%     28%     29%     30%     31%     32%     33%     34%     35%     36%     37%     38%     39%     40%     41%     42%     43%     44%     45%     46%     47%     48%     49%     50%     51%     52%     53%     54%     55%     56%     57%     58%     59%     60%     61%     62%     63%     64%     65%     66%     67%     68%     69%     70%     71%     72%     73%     74%     75%     76%     77%     78%     79%     80%     81%     82%     83%     84%     85%     86%     87%     88%     89%     90%     91%     92%     93%     94%     95%     96%     97%     98%     99%    100% 1      Everything is Ok
+
+Size:       8287944704
+Compressed: 5510535097
+ 
+-- Updated:1: super.img
+ 
+Installing Kernel...
+unknown fuse request opcode 2016
+
+7-Zip (a) 24.06 (arm64) : Copyright (c) 1999-2024 Igor Pavlov, 2016-2023 Tino Reichardt : 2024-05-26
+ 64-bit arm_v:8-A locale=C.UTF-8 Threads:8 OPEN_MAX:1024, ASM
+
+Scanning the drive for archives:
+  0M Scan /sideload/                    1 file, 5510535097 bytes (5256 MiB)
+
+Extracting archive: /sideload/package.zip
+unknown fuse request opcode 2016
+--
+Path = /sideload/package.zip
+Type = zip
+Physical Size = 5510535097
+64-bit = +
+Comment = signed by SignApk
+Characteristics = Zip64
+
+  0%    - boot.img
+  0%      6%     14%     23%     31%     42%     51%     57%     63%     76%     93%    Everything is Ok
+
+Size:       49283072
+Compressed: 5510535097
+ 
+-- Updated:1: boot.img
+ 
+unknown fuse request opcode 2016
+
+7-Zip (a) 24.06 (arm64) : Copyright (c) 1999-2024 Igor Pavlov, 2016-2023 Tino Reichardt : 2024-05-26
+ 64-bit arm_v:8-A locale=C.UTF-8 Threads:8 OPEN_MAX:1024, ASM
+
+Scanning the drive for archives:
+  0M Scan /sideload/                    1 file, 5510535097 bytes (5256 MiB)
+
+Extracting archive: /sideload/package.zip
+unknown fuse request opcode 2016
+--
+Path = /sideload/package.zip
+Type = zip
+Physical Size = 5510535097
+64-bit = +
+Comment = signed by SignApk
+Characteristics = Zip64
+
+  0%    - vendor_boot.img
+  0%     11%     23%     41%     59%     71%     89%    Everything is Ok
+
+Size:       17489920
+Compressed: 5510535097
+ 
+-- Updated:1: vendor_boot.img
+ 
+unknown fuse request opcode 2016
+
+7-Zip (a) 24.06 (arm64) : Copyright (c) 1999-2024 Igor Pavlov, 2016-2023 Tino Reichardt : 2024-05-26
+ 64-bit arm_v:8-A locale=C.UTF-8 Threads:8 OPEN_MAX:1024, ASM
+
+Scanning the drive for archives:
+  0M Scan /sideload/                    1 file, 5510535097 bytes (5256 MiB)
+
+Extracting archive: /sideload/package.zip
+unknown fuse request opcode 2016
+--
+Path = /sideload/package.zip
+Type = zip
+Physical Size = 5510535097
+64-bit = +
+Comment = signed by SignApk
+Characteristics = Zip64
+
+  0%    - vbmeta.img
+  0%    Everything is Ok
+
+Size:       65536
+Compressed: 5510535097
+ 
+-- Updated:1: vbmeta.img
+ 
+unknown fuse request opcode 2016
+
+7-Zip (a) 24.06 (arm64) : Copyright (c) 1999-2024 Igor Pavlov, 2016-2023 Tino Reichardt : 2024-05-26
+ 64-bit arm_v:8-A locale=C.UTF-8 Threads:8 OPEN_MAX:1024, ASM
+
+Scanning the drive for archives:
+  0M Scan /sideload/                    1 file, 5510535097 bytes (5256 MiB)
+
+Extracting archive: /sideload/package.zip
+unknown fuse request opcode 2016
+--
+Path = /sideload/package.zip
+Type = zip
+Physical Size = 5510535097
+64-bit = +
+Comment = signed by SignApk
+Characteristics = Zip64
+
+  0%    - dtbo.img
+  0%    Everything is Ok
+
+Size:       1501876
+Compressed: 5510535097
+ 
+-- Updated:1: dtbo.img
+ 
+Installing Optics...
+unknown fuse request opcode 2016
+
+7-Zip (a) 24.06 (arm64) : Copyright (c) 1999-2024 Igor Pavlov, 2016-2023 Tino Reichardt : 2024-05-26
+ 64-bit arm_v:8-A locale=C.UTF-8 Threads:8 OPEN_MAX:1024, ASM
+
+Scanning the drive for archives:
+  0M Scan /sideload/                    1 file, 5510535097 bytes (5256 MiB)
+
+Extracting archive: /sideload/package.zip
+unknown fuse request opcode 2016
+--
+Path = /sideload/package.zip
+Type = zip
+Physical Size = 5510535097
+64-bit = +
+Comment = signed by SignApk
+Characteristics = Zip64
+
+  0%    - optics.img
+  0%    Everything is Ok
+
+Size:       5541888
+Compressed: 5510535097
+ 
+-- Updated:1: optics.img
+ 
+Installing Prism...
+unknown fuse request opcode 2016
+
+7-Zip (a) 24.06 (arm64) : Copyright (c) 1999-2024 Igor Pavlov, 2016-2023 Tino Reichardt : 2024-05-26
+ 64-bit arm_v:8-A locale=C.UTF-8 Threads:8 OPEN_MAX:1024, ASM
+
+Scanning the drive for archives:
+  0M Scan /sideload/                    1 file, 5510535097 bytes (5256 MiB)
+
+Extracting archive: /sideload/package.zip
+unknown fuse request opcode 2016
+--
+Path = /sideload/package.zip
+Type = zip
+Physical Size = 5510535097
+64-bit = +
+Comment = signed by SignApk
+Characteristics = Zip64
+
+  0%    - prism.img
+  0%     33%     84%    Everything is Ok
+
+Size:       6217728
+Compressed: 5510535097
+ 
+-- Updated:1: prism.img
+ 
+ReCoreUI successfully installed.
+ If you want to reboot to recovery, press vol + 
+ If you want to close the installer, press vol - 
+I:TWFunc::Set_Brightness: Setting brightness control to 255
+I:Set overlay: ''
+I:TWFunc::Set_Brightness: Setting brightness control to 5
+I:TWFunc::Set_Brightness: Setting brightness control to 0
+I:TWFunc::Set_Brightness: Setting brightness control to 255
+I:Set overlay: ''
+Installer closed... 
+ Unmounting /cache 
+I:Updater process ended with RC=0
+I:Install took 795 second(s).
+minadbd W 12-17 23:20:55   402   402 sockets.cpp:279] timeout expired while flushing socket, closing
+minadbd I 12-17 23:20:55   402   443 minadbd_services.cpp:159] revents: 16
+I:[MTP] Starting MTP
+I:sending message to add 65537 '/sdcard' 'sdcard'
+I:Message sent, add storage ID: 65537 '/sdcard'
+I:Unable to mount '/external_sd'
+I:Actual block device: '/dev/block/mmcblk0p1', current file system: 'vfat'
+matches was 1 on <</dev/b>>
+matches was 1 on <</dev/b>>
+I:sending message to add 65540 '/data/media' 'Internal Storage'
+I:Message sent, add storage ID: 65540 '/data/media'
+I:Set page: 'action_complete'
+I:operation_end - status=0
+I:[MTP] created new mtpserver object
+I:[MTP] mtppipe add storage 65537 '/sdcard'
+I:[MTP] mtppipe add storage 65540 '/data/media'
+I:Set page: 'clear_vars'
+I:Set page: 'advanced'
+I:Set page: 'copylog'
+I:Set page: 'action_page'
+I:operation_start: 'Copy Log'
+matches was 1 on <</dev/b>>
+matches was 1 on <</dev/b>>

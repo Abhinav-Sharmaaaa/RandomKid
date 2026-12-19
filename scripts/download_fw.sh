@@ -153,7 +153,7 @@ for i in "${FIRMWARES[@]}"; do
     mkdir -p "$ODIN_DIR/${MODEL}_${CSC}"
     # Prefer the prebuilt multi-threaded (Rust) samloader, fall back to Anan's samloader
     FAST_SAMLOADER="$SRC_DIR/prebuilts/samloader/samloader"
-    if [ -x "$FAST_SAMLOADER" ] && "$FAST_SAMLOADER" download -m "$MODEL" -r "$CSC" -j 8 \
+    if [ -x "$FAST_SAMLOADER" ] && "$FAST_SAMLOADER" download --model "$MODEL" --region "$CSC" --threads 16 \
             -o "$ODIN_DIR/${MODEL}_${CSC}/firmware.zip" 1> /dev/null; then
         :
     else
