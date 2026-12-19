@@ -103,7 +103,7 @@ jobs:
         continue-on-error: true
         run: |
           mkdir -p report
-          ./scripts/make_rom.sh 2>&1 | tee report/make_rom.log
+          ./scripts/make_rom.sh -z 2>&1 | tee report/make_rom.log
 
       - name: Upload output
         if: always()
