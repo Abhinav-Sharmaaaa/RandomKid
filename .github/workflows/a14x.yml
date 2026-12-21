@@ -2,6 +2,12 @@ name: Build a14x (Galaxy A14 5G)
 
 on:
   workflow_dispatch:
+    inputs:
+      upload_cloud:
+        description: 'Upload ROM to Hugging Face dataset'
+        required: false
+        default: true
+        type: boolean
 
 concurrency:
   group: ${{ github.workflow }}-${{ github.ref }}
@@ -105,13 +111,43 @@ jobs:
           mkdir -p report
           ./scripts/make_rom.sh -z 2>&1 | tee report/make_rom.log
 
-      - name: Upload output
+      - name: Upload report
         if: always()
         uses: actions/upload-artifact@v7
         with:
-          name: a14x-output
-          path: |
-            out/*.zip
-            out/*.tar
-            report/
+          name: a14x-report
+          path: report/
           if-no-files-found: warn
+
+      - name: Upload ROM to Hugging Face
+        if: inputs.upload_cloud == true
+        env:
+          HF_TOKEN: ${{ secrets.HF_TOKEN }}
+          HF_REPO: Abhinav2654/RandomKid-a14x
+          RUN_NUMBER: ${{ github.run_number }}
+        run: |
+          set -euo pipefail
+          [ -n "${HF_TOKEN:-}" ] || { echo "HF_TOKEN secret is not set"; exit 1; }
+          ROM_FILE=$(find out -maxdepth 1 -type f -name '*.zip' ! -name '*target_files*' | head -n 1)
+          [ -n "$ROM_FILE" ] || { echo "No flashable zip found in out/"; ls -lh out; exit 1; }
+          ls -lh "$ROM_FILE"
+          sha256sum "$ROM_FILE"
+          pip install -q --upgrade huggingface_hub
+          export ROM_FILE PATH_IN_REPO="releases/a14x/$(basename "$ROM_FILE")"
+          python3 - <<'PY'
+          import os
+          from huggingface_hub import HfApi
+          api = HfApi(token=os.environ["HF_TOKEN"])
+          repo = os.environ["HF_REPO"]
+          api.create_repo(repo_id=repo, repo_type="dataset", exist_ok=True)
+          api.upload_file(
+              path_or_fileobj=os.environ["ROM_FILE"],
+              path_in_repo=os.environ["PATH_IN_REPO"],
+              repo_id=repo,
+              repo_type="dataset",
+              commit_message=f"Add {os.environ['PATH_IN_REPO']} (run {os.environ['RUN_NUMBER']})",
+          )
+          PY
+          URL="https://huggingface.co/datasets/$HF_REPO/resolve/main/$PATH_IN_REPO"
+          echo "Download link: $URL"
+          echo "### Uploaded: $URL" >> "$GITHUB_STEP_SUMMARY"
