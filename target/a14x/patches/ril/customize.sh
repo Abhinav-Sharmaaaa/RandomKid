@@ -1,0 +1,1 @@
+SET_PROP "system" "ro.telephony.sim_slots.count" "2"

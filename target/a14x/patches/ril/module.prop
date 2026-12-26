@@ -1,0 +1,4 @@
+id=ril
+name=RIL fixes
+author=Abhinav-Sharmaaaa
+description=Sets the SIM slot count for a14x (ported from ReCoreUI-Revamp).
