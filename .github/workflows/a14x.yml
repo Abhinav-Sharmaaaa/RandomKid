@@ -116,7 +116,9 @@ jobs:
         uses: actions/upload-artifact@v7
         with:
           name: a14x-report
-          path: report/
+          path: |
+            report/
+            out/fw/SM-A146B_INS/avb/vbmeta_patched.img
           if-no-files-found: warn
 
       - name: Upload ROM to Hugging Face
