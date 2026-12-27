@@ -1,0 +1,4 @@
+id=noknoxguard
+name=Remove Knox Guard
+author=Abhinav-Sharmaaaa
+description=Deletes Knox Guard (kgclient) to avoid remote bootloader re-lock.
